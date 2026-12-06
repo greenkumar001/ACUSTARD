@@ -1,5 +1,29 @@
 // Image constants for the website
 export const IMAGES = {
+  // Company images
+  logo: "/ACUSTARD.jpeg",
+  office: "/office.avif",
+  team: "/Team.avif",
+
+
+  // Background images for different sections
+  backgrounds: {
+     tech: "/tech.avif",
+  circuit: "/circuit.avif",
+  data: "/data.avif",
+  design: "/design.avif",
+  gradient: "/gradient.avif",
+  abstract: "/abstract.avif",
+  network: "/network.avif",
+  digital: "/digital.avif",
+  ai: "/ai.avif",
+  cyber: "/cyber.avif",
+  software: "/software.avif",
+  development: "/development.avif",
+  }
+,
+  // Portfolio
+
   // Project showcase
   projects: [
 
