@@ -1,33 +1,51 @@
 // Image constants for the website
 export const IMAGES = {
-  // Company images
-  logo: "/ACUSTARD.jpeg",
-  office: "/office.avif",
-  team: "/Team.avif",
-
-  // Hero section
-  hero: "https://images.unsplash.com/photo-1581090700227-8e3b68af33f0?q=80&w=2070&auto=format&fit=crop",
-
-  // Background images for different sections
-  backgrounds: {
-     tech: "/tech.avif",
-  circuit: "/circuit.avif",
-  data: "/data.avif",
-  design: "/design.avif",
-  gradient: "/gradient.avif",
-  abstract: "/abstract.avif",
-  network: "/network.avif",
-  digital: "/digital.avif",
-  ai: "/ai.avif",
-  cyber: "/cyber.avif",
-  software: "/software.avif",
-  development: "/development.avif",
-  }
-,
-  // Portfolio
-
   // Project showcase
   projects: [
+
+{
+  id: "splitmyvideo",
+  title: "SplitMyVideo",
+  category: "Web Development",
+  src: "/Splitmyvideo.png",
+  alt: "SplitMyVideo Online Video Splitter",
+
+  description:
+    "A free browser-based video splitting tool that allows users to split large and high-resolution videos into smaller clips.",
+
+  overview:
+    "We developed SplitMyVideo, a privacy-focused online video splitting platform that allows users to split large video files into smaller clips directly in their browser. Powered by FFmpeg WebAssembly, all video processing happens locally on the user's device without uploading videos to external servers. The platform supports high-resolution video workflows, multiple split durations, and convenient clip downloads.",
+
+  duration: "Ongoing Development",
+  client: "Acustard Technologies",
+
+  technologies: [
+    "Next.js",
+    "React",
+    "FFmpeg WebAssembly",
+    "JavaScript",
+    "OPFS",
+  ],
+
+  features: [
+    "Browser-based video processing",
+    "No server-side video uploads",
+    "Split videos into multiple clips",
+    "Support for large video files",
+    "High-resolution and 4K video workflows",
+    "Individual clip downloads",
+    "ZIP download for multiple clips",
+    "Local storage management",
+    "Responsive user interface",
+  ],
+
+  results:
+    "Built a privacy-focused video splitting platform with successfully tested large-file and 4K workflows, allowing users to process videos locally without relying on server-side uploads.",
+
+  completed: "2026",
+
+  url: "https://splitmyvideo.acustardtechnologies.com/",
+},
   {
     id: "devrath-industries",
     title: "Devrath Industries Pvt. Ltd.",
@@ -64,45 +82,7 @@ export const IMAGES = {
 
     url: "https://www.devrathindustries.com/",
   },
-
-  {
-    id: "sun-energy-systems",
-    title: "SunEnergySystems",
-    category: "Web Development",
-    src: "/SunEnergy.jpeg",
-    alt: "SunEnergySystems Website",
-
-    description:
-      "A modern renewable energy website designed to promote solar energy solutions and services.",
-
-    overview:
-      "We designed and developed a modern website for SunEnergySystems to showcase their renewable energy services and solar solutions. The platform focuses on clear communication, intuitive navigation, and a responsive user experience across desktop, tablet, and mobile devices.",
-
-    duration: "2 Months",
-    client: "SunEnergySystems",
-
-    technologies: [
-      "Next.js",
-      "Express",
-      "PostgreSQL",
-    ],
-
-    features: [
-      "Modern renewable energy website",
-      "Solar services and solutions showcase",
-      "Responsive design across all devices",
-      "Intuitive user experience and navigation",
-    ],
-
-    results:
-      "The website provides SunEnergySystems with a professional digital platform to promote renewable energy solutions, communicate their services, and connect with potential customers.",
-
-    completed: "2025",
-
-    url: "https://sunenergysystem.vercel.app/",
-  },
-
-  {
+{
     id: "nexgenbr-technologies",
     title: "NexGenBR Technologies",
     category: "EdTech & Software Development",
@@ -157,7 +137,42 @@ export const IMAGES = {
 
     url: "https://nexgenbrtechnologies.com/",
   },
+  {
+    id: "sun-energy-systems",
+    title: "SunEnergySystems",
+    category: "Web Development",
+    src: "/SunEnergy.jpeg",
+    alt: "SunEnergySystems Website",
 
+    description:
+      "A modern renewable energy website designed to promote solar energy solutions and services.",
+
+    overview:
+      "We designed and developed a modern website for SunEnergySystems to showcase their renewable energy services and solar solutions. The platform focuses on clear communication, intuitive navigation, and a responsive user experience across desktop, tablet, and mobile devices.",
+
+    duration: "2 Months",
+    client: "SunEnergySystems",
+
+    technologies: [
+      "Next.js",
+      "Express",
+      "PostgreSQL",
+    ],
+
+    features: [
+      "Modern renewable energy website",
+      "Solar services and solutions showcase",
+      "Responsive design across all devices",
+      "Intuitive user experience and navigation",
+    ],
+
+    results:
+      "The website provides SunEnergySystems with a professional digital platform to promote renewable energy solutions, communicate their services, and connect with potential customers.",
+
+    completed: "2025",
+
+    url: "https://sunenergysystem.vercel.app/",
+  },
   // Dummy projects can remain below
   {
     id: "mobile-banking-app",
