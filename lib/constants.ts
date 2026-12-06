@@ -313,12 +313,12 @@ export const IMAGES = {
 
   // Team members
   team_members: [
-    {
-      name: "Greenkumar Bisen",
-      role: "Founder & CEO",
-      image: "/Greenkumar.png",
-      bio: "Visionary leader with over 5+ years of experience in the technology industry.",
-    },
+    // {
+    //   name: "Greenkumar Bisen",
+    //   role: "Founder & CEO",
+    //   image: "/Greenkumar.png",
+    //   bio: "Visionary leader with over 5+ years of experience in the technology industry.",
+    // },
 /*{
       name: "Jane Smith",
       role: "CTO",
