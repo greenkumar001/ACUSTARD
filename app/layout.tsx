@@ -7,7 +7,7 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { WhatsappButton } from "@/components/whatsapp-button"
 import { ScrollToTop } from "@/components/scroll-to-top"
 import { AiAssistant } from "@/components/ai-assistant"
-
+import { Analytics } from "@vercel/analytics/next"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
@@ -125,7 +125,9 @@ export default function RootLayout({
 
           <WhatsappButton />
           <AiAssistant />
+          <Analytics />
         </ThemeProvider>
+
       </body>
     </html>
   )
